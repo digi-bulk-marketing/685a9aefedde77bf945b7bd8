@@ -1,9 +1,14 @@
 # Sociostrophy
 
-- Rebranding ID: 685a9aefedde77bf945b7bd8
-- User ID: 658aac0f6e52cd4b566e26ab
-- App name: Sociostrophy
-- Product name: Button Sender
+Sociostrophy by Sociostrophy.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/3f871396-e4df-4f4b-a35c-cf60b3a21034.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/3f871396-e4df-4f4b-a35c-cf60b3a21034.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/685a9aefedde77bf945b7bd8/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Sociostrophy** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/685a9aefedde77bf945b7bd8/releases/latest) and reinstall.
